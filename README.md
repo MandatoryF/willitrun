@@ -1,5 +1,12 @@
 # GPU Check — “Is This Actually Running on My GPU?”
 
+## Download (Windows)
+
+Get the standalone executable here:
+👉 https://mandatoryfun.lemonsqueezy.com/checkout/buy/PASTE_YOUR_LINK
+
+After downloading, unzip and run `gpu-check.exe`.
+
 A local diagnostic utility that reports what compute backend is actually usable in this environment:
 - CPU
 - CUDA (NVIDIA)
