@@ -1,0 +1,3 @@
+# V1 can run with zero dependencies.
+# Optional: install PyTorch if you want CUDA evaluation via torch in this Python environment.
+# Optional: install onnxruntime-directml or torch-directml if you want DirectML evaluation.

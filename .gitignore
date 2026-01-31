@@ -1,0 +1,15 @@
+# PyInstaller output
+/dist/
+/build/
+*.spec
+
+# Local reports
+/reports/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
